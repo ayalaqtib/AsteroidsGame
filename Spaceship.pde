@@ -30,4 +30,45 @@ class Spaceship extends Floater
 
     myPointDirection = 0;
     }
-}
+    
+    
+    //getter methods for Bullet class
+    public double getMyCenterX() {
+      return myCenterX;
+    }
+    
+    public double getMyCenterY() {
+      return myCenterY;
+    }
+    
+    public double getMyXspeed() {
+      return myXspeed;
+    }
+    
+    public double getMyYspeed() {
+      return myYspeed;
+    }
+    
+    public double getMyPointDirection() {
+      return myPointDirection;
+    }
+
+
+
+}//end of Spaceship class
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
